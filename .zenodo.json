@@ -1,0 +1,21 @@
+{
+  "upload_type": "software",
+  "title": "Post-Distribution Monitoring Analysis Toolkit, Synthetic Demo",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Base R scripts for cash programme post-distribution monitoring: stratified sample selection with proportionate allocation, indicator estimates with exact confidence intervals, modified Poisson prevalence ratios with robust variance, data quality checks and a comparison of two rounds. All data are fictional.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "post-distribution monitoring",
+    "cash assistance",
+    "sampling",
+    "R",
+    "synthetic data"
+  ]
+}

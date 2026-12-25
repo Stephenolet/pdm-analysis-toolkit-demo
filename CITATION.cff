@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+title: "Post-Distribution Monitoring Analysis Toolkit, Synthetic Demo"
+type: software
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+authors:
+  - family-names: Olet
+    given-names: Stephen Charles
+    orcid: "https://orcid.org/0009-0003-1703-4522"
+    affiliation: International Rescue Committee, Uganda
